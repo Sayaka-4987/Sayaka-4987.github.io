@@ -1,0 +1,13 @@
+{% assign link_groups = "friends,following" | split: "," %}
+{% for group in link_groups %}
+    {% assign links = site[group] %}
+    {% if links.size > 0 %}
+    <hr>
+    <h5>{{ group | upcase }}</h5>
+    <ul class="list-inline">
+        {% for friend in links %}
+            <li><a href="{{ friend.href }}">{{ friend.title }}</a></li>
+        {% endfor %}
+    </ul>
+    {% endif %}
+{% endfor %}
