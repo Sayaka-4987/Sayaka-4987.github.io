@@ -13,8 +13,6 @@ tags:								    # 标签
     - 计算机体系结构
 ---
 
-# 新学期专业课笔记更新
-
 这学期真的课很硬，有一堆实验和大作业要做……希望人没事
 
 - [21-Spring-操作系统笔记.md](https://github.com/Sayaka-4987/Notes_for_BJTU_Finals/blob/main/21-Spring-%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F%E7%AC%94%E8%AE%B0.md) 

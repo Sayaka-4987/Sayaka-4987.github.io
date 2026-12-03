@@ -12,8 +12,6 @@ tags:								    # 标签
     - Vibe Coding
 ---
 
-# Vibe Coding 在 Azure 上跑通 Xray + REALITY VPN
-
 这篇不是“擅自建立、使用非法定信道进行国际联网”的教程，配个 REALITY 协议的 VPN 很容易，不需要我教。
 
 这是一次我以为可以无脑的让 Agent 给我 --yolo 配一个简单的工具，结果最后变成在补课计算机基础知识、debug Linux、systemd 和网络的故事。

@@ -12,8 +12,6 @@ tags:                                    # 标签
     - 权力
 ---
 
-# 我研究了一下 Rejuvenation，发现字面意思就是使……变年轻 
-
 大学有一次考英语四六级，写作文提到“中华民族伟大复兴”，我也不知道官方翻译是什么，凭直觉写了 Make China Great Again。走出考场一问，大家全都是这么翻译的。
 
 后来才知道，官方翻译是 the Great Rejuvenation of the Chinese Nation，选择了一个大部分四六级考生都不认识的词 Rejuvenation，成功避开了和美国总统构成版权冲突。

@@ -12,8 +12,6 @@ tags:								    # 标签
     - Manjaro
 ---
 
-# 折腾一个 manjaro XFCE 操作系统环境
-
 物理机 Windows 10 系统，环境使用 VMware Workstation
 
 目前已知问题1是 VMtool 不会自适应分辨率，已知问题2是~~我不太会用 Linux~~
